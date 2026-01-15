@@ -1,0 +1,23 @@
+@@ -1255,21 +1248,7 @@
+ 	}
+ }
+ 
+-
+-if (typeof window.Capacitor !== 'undefined') {
+-	// trick to load capacitor ble
+-	const _lazyloadSerial = function(){
+-		if (window.CapacitorBLESerial){
+-			window.bleSerial = new window.CapacitorBLESerial();
+-		} else {
+-			setTimeout(_lazyloadSerial, 1000)
+-		}
+-	};
+-	setTimeout(_lazyloadSerial, 1000)
+-	
+-} else {
+-	window.bleSerial = new NimBLESerial();
+-}
++const bleSerial = new NimBLESerial();
+ 
+ // File read/write
+ 

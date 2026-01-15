@@ -5,6 +5,7 @@
     <title>MicroBlocks</title>
     <meta
       name="viewport"
+      id="viewport-meta"
       content="viewport-fit=cover, width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no"
     />
     <meta name="format-detection" content="telephone=no" />
@@ -41,6 +42,12 @@
       .emscripten { padding-right: 0; margin-left: auto; margin-right: auto; display: block; }
       div.emscripten { text-align: center; }
       canvas.emscripten { border: 0px none; margin-left: 0px; margin-top: -18px }
+
+      /* Scale the canvas container for larger UI on tablets */
+      .canvas-scale-container {
+        transform-origin: top left;
+        /* Scale factor will be set by JavaScript based on screen size */
+      }
 
       .spinner {
         height: 30px;

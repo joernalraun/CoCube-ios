@@ -26,7 +26,8 @@ export default defineConfig({
         'FileSaver.js',
         'gp_wasm.js',
         'gp_wasm.wasm',
-        'gp_wasm.data'
+        'gp_wasm.data',
+        'calliope-starter.ubp'
       ];
       
       files.forEach(file => {
